@@ -9,10 +9,10 @@ export default function Navbar() {
 
       {/* Nav Links */}
       <div className="hidden md:flex gap-8 items-center h-full">
-        {["Programs", "Trainers", "Memberships", "Facility", "Contact"].map((item) => (
+        {["Programs", "Trainers", "Memberships", "Contact"].map((item) => (
           <a
             key={item}
-            href="#"
+            href={`#${item.toLowerCase()}`}
             className="font-black uppercase tracking-tighter text-zinc-400 hover:text-white hover:bg-zinc-900 transition-all duration-150 h-full flex items-center px-4 hover:-translate-y-0.5"
             style={{ fontFamily: "Lexend, sans-serif" }}
           >

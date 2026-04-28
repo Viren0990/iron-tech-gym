@@ -1,6 +1,6 @@
 export default function TrainersSection() {
   return (
-    <section className="py-[128px] w-full bg-[#0e0e0e] border-y border-[#2a2a2a]">
+    <section className="py-[128px] w-full bg-[#0e0e0e] border-y border-[#2a2a2a]" id="trainers">
       <div className="max-w-[1280px] mx-auto px-16">
         <div className="text-center mb-16 max-w-3xl mx-auto">
           <span

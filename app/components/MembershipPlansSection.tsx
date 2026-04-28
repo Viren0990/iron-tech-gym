@@ -1,6 +1,6 @@
 export default function MembershipPlansSection() {
   return (
-    <section className="py-[128px] w-full max-w-[1280px] mx-auto px-16">
+    <section className="py-[128px] w-full max-w-[1280px] mx-auto px-16" id="memberships">
       <div className="text-center mb-16">
         <h2
           className="text-[48px] font-bold leading-[1.1] tracking-[-0.02em] text-[#e4e2e1] uppercase mb-4"

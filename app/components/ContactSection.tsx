@@ -32,7 +32,7 @@ export default function ContactSection() {
                 <span className="material-symbols-outlined text-[#f4c430]">location_on</span>
               </div>
               <span className="text-[18px]" style={{ fontFamily: "Inter, sans-serif" }}>
-                123 Iron Avenue, Bandra West, Mumbai
+                123 Iron Avenue, Koregaon Park, Pune
               </span>
             </div>
             <div className="flex items-center gap-6 text-[#e4e2e1]">

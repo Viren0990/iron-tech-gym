@@ -9,6 +9,7 @@ import Footer from "./components/Footer";
 import CtaBanner from "./components/CtaBanner";
 import ContactSection from "./components/ContactSection";
 import ContactPopup from "./components/ContactPopup";
+import WhatsAppButton from "./components/WhatsAppButton";
 
 export default function Home() {
   return (
@@ -48,6 +49,7 @@ export default function Home() {
       
       {/* Global Popup for #join links */}
       <ContactPopup />
+      <WhatsAppButton />
     </div>
   );
 }

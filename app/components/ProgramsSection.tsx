@@ -1,6 +1,6 @@
 export default function ProgramsSection() {
   return (
-    <section className="py-[128px] w-full max-w-[1280px] mx-auto px-16">
+    <section className="py-[128px] w-full max-w-[1280px] mx-auto px-16" id="programs">
       <div className="flex justify-between items-end mb-16">
         <div>
           <h2

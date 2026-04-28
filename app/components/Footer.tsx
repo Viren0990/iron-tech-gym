@@ -19,11 +19,19 @@ export default function Footer() {
           </a>
         ))}
       </div>
-      <div
-        className="text-xs font-bold uppercase tracking-widest text-zinc-500"
-        style={{ fontFamily: "Lexend, sans-serif" }}
-      >
-        © 2024 IRON &amp; ELITE. ALL RIGHTS RESERVED.
+      <div className="flex flex-col items-center md:items-end gap-2">
+        <div
+          className="text-xs font-bold uppercase tracking-widest text-zinc-400"
+          style={{ fontFamily: "Lexend, sans-serif" }}
+        >
+          Contact Us: +91 98765 43210 | info@ironandelite.in
+        </div>
+        <div
+          className="text-xs font-bold uppercase tracking-widest text-zinc-500"
+          style={{ fontFamily: "Lexend, sans-serif" }}
+        >
+          © 2024 IRON &amp; ELITE. ALL RIGHTS RESERVED.
+        </div>
       </div>
     </footer>
   );
